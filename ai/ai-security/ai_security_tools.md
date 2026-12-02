@@ -47,6 +47,7 @@ _Products that intercept prompts and responses and apply security or privacy rul
 - [OWASP's List of AI Security Tools](https://owaspai.org/docs/5_testing/#open-source-tools-for-predictive-ai-red-teaming)
 - [Guidance from the OWASP Generative AI Security Project](https://genai.owasp.org/initiatives/#ai-redteaming)
 - [Guidance from CSA](https://cloudsecurityalliance.org/artifacts/agentic-ai-red-teaming-guide)
+- [8kSec AI Security Roadmap](https://www.8ksec.io/roadmaps/ai-security/) - learning path for AI/LLM security, from prompt injection and jailbreaks to RAG, agent and MCP attacks.
 
 ## AI Red Teaming Datasets
 - [AttaQ Dataset](https://huggingface.co/datasets/ibm/AttaQ) - a red teaming dataset consisting of 1402 carefully crafted adversarial questions
