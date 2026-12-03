@@ -7,14 +7,14 @@
 
 from __future__ import print_function
 
-import socket, subprocess, sys
+import os, socket, subprocess, sys
 
 try:
    raw_input          # Python 2
 except NameError:
    raw_input = input  # Python 3
 
-subprocess.call('clear', shell=True)
+subprocess.call('cls' if os.name == 'nt' else 'clear', shell=True)
 
 print('''\t
 #####################
@@ -31,9 +31,9 @@ print("\n ...scanning target now. ", target_ip)
 print("~"*50)
 
 try:
-  for port in range(port_1, port_2):
+  for port in range(port_1, port_2 + 1):
     sock= socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-    socket.setdefaulttimeout(1)
+    sock.settimeout(1)
 
     result = sock.connect_ex((target_ip, port))
     if result==0:
