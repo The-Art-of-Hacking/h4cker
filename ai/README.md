@@ -12,3 +12,4 @@ This section groups AI resources into security, LLM engineering, incident respon
 - [OWASP AI Security Testing Guidance](https://owaspai.org/docs/5_testing/)
 - [Cisco AI Security](https://aisecurity.cisco.com/)
 - [Awesome LLM Security](https://github.com/corca-ai/awesome-llm-security)
+- [CISA KEV and NVD CVE Vulnerability MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Free zero-key MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records (hosted at [McpStamp](https://mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/)).
