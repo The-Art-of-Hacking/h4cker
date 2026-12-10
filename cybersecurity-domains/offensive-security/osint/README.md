@@ -34,6 +34,7 @@ Ethical hackers document their findings and provide insights to organizations on
 - [Opsis](https://useopsis.com/) - Finds the accounts linked to an email address, username or domain across 1000+ source modules (reverse email lookup). Freemium.
 - [PRISM](https://github.com/NovaCode37/Prism-platform) - Self-hosted OSINT platform with a web dashboard: domains, IPs, emails, phone numbers and usernames across 22+ modules, with an exposure score, entity graph and HTML/PDF reports.
 - [Recon-NG](https://github.com/lanmaster53/recon-ng)
+- [RemoveDog Metadata Inspector](https://remove.dog/tools/metadata-inspector) - Free browser-local EXIF, GPS, XMP, IPTC, and C2PA container metadata inspector for JPEG, PNG, WebP, AVIF, and HEIC with zero uploads ([MIT CLI/library](https://github.com/0xDrummer/metadata-inspector)).
 - [Scrapy](https://scrapy.org)
 - [Screaming Frog](https://www.screamingfrog.co.uk)
 - [Shodan](https://shodan.io)
