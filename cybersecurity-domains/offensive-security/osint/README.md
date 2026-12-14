@@ -40,6 +40,7 @@ Ethical hackers document their findings and provide insights to organizations on
 - [SubdomainRadar](https://subdomainradar.io)
 - [SpiderFoot](http://spiderfoot.net)
 - [theHarvester](https://github.com/laramies/theHarvester)
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account, and premium data is paid.
 - [Visual SEO Studio](https://visual-seo.com/)
 - [Web Data Extractor](http://www.webextractor.com)
 - [Xenu](http://home.snafu.de)
