@@ -19,6 +19,7 @@ The following is a collection of different LLM frameworks in alphabetical order:
 - [Flappy](https://github.com/pleisto/flappy): Production-Ready LLM Agent SDK for Every Developer 
 - [Griptape](https://github.com/griptape-ai/griptape): Python framework for AI workflows and pipelines with chain of thought reasoning, external tools, and memory. 
 - [Haystack](https://github.com/deepset-ai/haystack): NLP framework to interact with your data using Transformer models and LLMs 
+- [Heym](https://github.com/heymrun/heym): Self-hosted runtime for building and running AI agents and workflows on a visual canvas, with MCP tools, human approval steps, execution traces, and evaluations.
 - [Hyv](https://github.com/failfa-st/hyv): Probably the easiest way to use any AI Model in Node.js and create complex interactions with ease. 
 - [Lagent](https://github.com/InternLM/lagent): A lightweight framework for building LLM-based agents 
 - [LangStream](https://github.com/LangStream/langstream): Framework for building and running event-driven LLM applications using no-code and Python (including LangChain-based) agents. 
