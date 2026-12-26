@@ -103,6 +103,7 @@ Ethical hackers document their findings and provide insights to organizations on
 - LeakRadar: https://leakradar.io
 - PwnDB: https://github.com/davidtavarez/pwndb
 - Scavenger: https://github.com/rndinfosecguy/Scavenger
+- VantaPrism: https://vantaprism.io/threat-report
 - WhatBreach: https://github.com/Ekultek/WhatBreach
 
 ### IP address and DNS Lookup Tools
