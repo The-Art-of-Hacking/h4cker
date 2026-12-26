@@ -128,6 +128,7 @@ Ethical hackers document their findings and provide insights to organizations on
 * [TKMetrics](https://tkmetrics.com/) - Compare public TikTok creators on median views per post and engagement (free searches show 3 creators; filters and CSV export are paid).
 * [IGDataHub](https://igdatahub.com/) - Look up a public Instagram profile, hashtag or place: followers, engagement rate, top posts and follower history (lookups are free; CSV export is paid).
 * [SnapDataHub](https://snapdatahub.com/) - Look up a public Snapchat creator's subscribers and Spotlight performance, plus a daily Rising Creators list and trending hashtags and sounds (influencer search shows 3 creators free; more is paid).
+* [Unduhku](https://unduhku.com/) - Free browser-based TikTok downloader for archiving public videos as watermark-free MP4, muted video, MP3/M4A audio or Photo Mode slides (no login; Indonesian interface).
 
 ### Acquisitions and 
 - [OCCRP Aleph](https://aleph.occrp.org/) - The global archive of research material for investigative reporting.
