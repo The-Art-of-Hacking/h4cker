@@ -101,12 +101,12 @@ In conclusion, the adoption of DevOps, CI/CD, and DevSecOps is transformative, e
   - [Gitploy](https://www.gitploy.io/) - Build the deployment system around GitHub in minutes.
   - [Dagger](https://dagger.io/) - CI/CD as Code that Runs Anywhere.
 - Public Services
-  - [Travis CI](https://travis-ci.org/) - easily sync your projects, you’ll be testing your code in minutes.
+  - [Travis CI](https://www.travis-ci.com/) - easily sync your projects, you’ll be testing your code in minutes.
   - [Circle CI](https://circleci.com/) - powerful CI/CD pipelines that keep code moving.
   - [Bitrise](https://www.bitrise.io/) - CI/CD for mobile applications.
   - [Buildkite](https://buildkite.com/) - run fast, secure, and scalable continuous integration pipelines on your own infrastructure.
-  - [Cirrus CI](https://cirrus-ci.org/) - continuous integration system built for the era of cloud computing.
   - [Codefresh](https://codefresh.io/) - GitOps automation platform for Kubernetes apps.
+  - [Depot](https://depot.dev/) - runs GitHub Actions workflows and container image builds on remote machines, with build caching.
   - [Github actions](https://github.com/features/actions) - GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD.
   - [Kraken CI](https://kraken.ci/) - Modern CI/CD, open-source, on-premise system that is highly scalable and focused on testing.
   - [Earthly](https://earthly.dev/) - Develop CI/CD pipelines locally and run them anywhere.
