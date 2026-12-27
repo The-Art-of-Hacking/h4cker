@@ -68,11 +68,11 @@ Use these datasets only for authorized evaluation of systems you are allowed to 
 
 ## GenAI Security Standards and Solution Landscapes
 
-- [OWASP GenAI Security Project](https://genai.owasp.org/) - Umbrella project for the LLM Top 10, AI security landscape, governance checklist, threat intelligence, agentic app security, secure AI adoption, data security, and AI red teaming initiatives.
-  - [LLM Top 10 (2026)](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) - Current top risks for LLM and GenAI applications.
-  - [AI Security Solutions Landscape for LLM and GenAI Apps Q2 2026](https://genai.owasp.org/resource/al-security-solutions-landscape-for-llm-and-gen-al-apps-q2-2026/) - Vendor-agnostic overview of tools mapped to key GenAI risks.
-  - [Threat Defense COMPASS 1.0](https://genai.owasp.org/resource/owasp-genai-security-project-threat-defense-compass-1-0/) - Consolidated view of threats, vulnerabilities, defenses, and mitigations for GenAI systems.
-  - [Solutions Reference Guide (Q2-Q3 2025)](https://genai.owasp.org/resource/owasp-genai-security-project-solutions-reference-guide-q2_q325/) - Catalog of commercial and open-source controls aligned to OWASP GenAI projects.
+- [OWASP GenAI Security Project](https://genai.owasp.org/) - umbrella project for **LLM Top 10**, AI security landscape, governance checklist, threat intelligence, agentic app security, secure AI adoption, data security, and AI red teaming initiatives.
+  - **LLM Top 10 (2026)** – updated top risks for LLM/GenAI applications.
+  - **AI Security Solution Landscape** – vendor-agnostic overview of tools mapped to key GenAI risks.
+  - **Threat Defense COMPASS 1.0** – consolidated view of threats, vulnerabilities, defenses, and mitigations for GenAI systems.
+  - **Solutions Reference Guide (Q2–Q3 2025)** – catalog of commercial and open source controls aligned to OWASP GenAI projects.
 
 ## AI Risk Maps and Secure Design Patterns
 
