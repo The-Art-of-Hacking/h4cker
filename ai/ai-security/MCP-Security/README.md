@@ -144,6 +144,7 @@ Unintended tool execution chains when using multiple MCP servers, causing data l
 - **mcp-watch**: Vulnerability scanning for insecure credentials and tool poisoning
 - **Trail Of Bits mcp-context-protector**: Security wrapper for untrusted MCP servers
 - **Vijil Evaluate**: Platform for evaluating AI agent reliability and security
+- **[Spellwarden](https://github.com/spellwarden-ai/spellwarden)**: Scans the agent skills and MCP servers that AI agents load, in CI and before each commit.
 
 ### Content Monitoring
 - **LangKit**: Toolkit for monitoring LLM outputs

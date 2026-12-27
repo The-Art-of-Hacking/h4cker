@@ -20,17 +20,21 @@ cheat-sheets/
 │   ├── tshark.md             # Terminal Wireshark
 │   ├── wireshark-filters.md  # Wireshark display filters
 │   ├── scapy.md              # Python packet manipulation
+│   ├── ip-command.md         # Linux iproute2 ip command
 │   └── insecure-protocols.md # List of insecure protocols
 │
 ├── forensics/                 # Digital forensics
-│   └── volatility.md         # Memory forensics with Volatility
+│   ├── volatility.md         # Memory forensics with Volatility
+│   └── memory-forensics.md   # Memory acquisition and analysis workflow
 │
 ├── exploitation/              # Exploitation tools
 │   ├── metasploit.md         # Metasploit Framework guide
 │   └── msfvenom.md           # Payload generation
 │
 ├── web-testing/               # Web application testing
-│   └── nikto.md              # Nikto web scanner
+│   ├── nikto.md              # Nikto web scanner
+│   ├── google-dorks.md       # Scoped Google search operators
+│   └── techniques.md         # Authorized web testing methodology
 │
 ├── linux/                     # Linux system administration
 │   ├── survival-guide.md     # Essential Linux commands
@@ -85,24 +89,28 @@ Each cheat sheet now includes:
 
 ### 4. New Cheat Sheets Created
 
-#### Networking (7 files)
+#### Networking (8 files)
 - **Nmap**: Complete guide with scan types, NSE scripts, evasion techniques
 - **Netcat**: Swiss Army knife usage including shells, file transfers, and pivoting
 - **Tcpdump**: Packet capture with comprehensive filters and analysis examples
 - **Tshark**: Terminal-based Wireshark usage
 - **Wireshark Filters**: Display filters for protocol analysis
 - **Scapy**: Python-based packet manipulation
+- **IP Command**: Linux iproute2 commands for interfaces, addresses, routes, and namespaces
 - **Insecure Protocols**: List of protocols to avoid
 
-#### Forensics (1 file)
+#### Forensics (2 files)
 - **Volatility**: Memory forensics framework for incident response and malware analysis
+- **Memory Forensics Overview**: Acquisition, integrity, and analysis workflow for RAM and related sources
 
 #### Exploitation (2 files)
 - **Metasploit**: Complete Metasploit Framework guide
 - **Msfvenom**: Payload generation for all platforms
 
-#### Web Testing (1 file)
+#### Web Testing (3 files)
 - **Nikto**: Web vulnerability scanner
+- **Google Dorks**: Scoped search operators for authorized site review
+- **Web Testing Techniques**: OWASP-aligned methodology for authorized assessments
 
 #### Linux (3 files)
 - **Survival Guide**: Essential Linux commands for security professionals

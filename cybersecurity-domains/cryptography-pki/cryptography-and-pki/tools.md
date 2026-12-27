@@ -31,6 +31,7 @@ This is a curated list of tools for this category.
 - [Java-Remote-Class-Loader -  Tool to send Java bytecode to your victims to load and execute using Java ClassLoader together with Reflect API](http://www.kitploit.com/2022/10/java-remote-class-loader-tool-to-send.html)
 - [Limelighter - A Tool For Generating Fake Code Signing Certificates Or Signing Real Ones](http://feedproxy.google.com/~r/PentestTools/~3/J9jpNvhhI4M/limelighter-tool-for-generating-fake.html)
 - [OpenAttack - An Open-Source Package For Textual Adversarial Attack](http://feedproxy.google.com/~r/PentestTools/~3/2ZyabkNMJZE/openattack-open-source-package-for.html)
+- [PDFFields SSL Certificate Decoder](https://www.pdffields.com/ssl-certificate-decoder) - Client-side X.509 and PEM certificate parser that decodes subject/issuer fields, SAN hostnames, validity dates, key algorithms, extensions, and SHA-256 fingerprints in the browser with no upload.
 - [PSC - E2E Encryption For Multi-Hop Tty Sessions Or Portshells + TCP/UDP Port Forward](http://feedproxy.google.com/~r/PentestTools/~3/OxGUMR638Ec/psc-e2e-encryption-for-multi-hop-tty.html)
 - [Private Set Membership (PSM) - Cryptographic Protocol That Allows Clients To Privately Query](http://feedproxy.google.com/~r/PentestTools/~3/pqJa8i58-Wk/private-set-membership-psm.html)
 - [PurpleSharp - C# Adversary Simulation Tool That Executes Adversary Techniques With The Purpose Of Generating Attack Telemetry In Monitored Windows Environments](http://feedproxy.google.com/~r/PentestTools/~3/IzAVJtYAZHU/purplesharp-c-adversary-simulation-tool.html)
