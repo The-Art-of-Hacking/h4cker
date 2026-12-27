@@ -169,7 +169,7 @@ Windows uses NTFS ACLs. Unix uses owner, group, other mode bits, and optional PO
 | Path trace | `tracert example.com` | `Test-NetConnection example.com -TraceRoute` | `traceroute example.com` |
 | Listening ports | `netstat -ano` | `Get-NetTCPConnection` | `ss -tulpn` |
 | Firewall profile | `netsh advfirewall show currentprofile` | `Get-NetFirewallProfile` | `ufw status` or `nft list ruleset` |
-| Download a URL | `curl.exe -I https://example.com` | `Invoke-WebRequest https://example.com` | `curl -I https://example.com` |
+| Download a URL | `curl.exe -o example.html https://example.com` | `Invoke-WebRequest https://example.com -OutFile example.html` | `curl -o example.html https://example.com` |
 
 On current Windows, `curl.exe` is the real curl binary. In PowerShell, bare `curl` may be an alias for `Invoke-WebRequest`.
 
