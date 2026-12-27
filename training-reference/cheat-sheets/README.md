@@ -39,6 +39,11 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [UFW - Uncomplicated Firewall](./firewall/ufw.md)
 - [Access Control Models](./firewall/access-control.md)
 
+### 🔄 [Reverse Engineering](./reverse-engineering/)
+- [Reverse Engineering Malware Tips](./reverse-engineering/reverse-malware-tips.md)
+- [Assembly Basics](./reverse-engineering/assembly-basics.md)
+- [Debugging Tools](./reverse-engineering/debugging-tools.md)
+
 ### 📝 [Scripting & Programming](./scripting/)
 - [Python for Security](./scripting/python-security.md)
 - [Bash Scripting](./scripting/bash.md)
