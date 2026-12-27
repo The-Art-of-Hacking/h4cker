@@ -9,7 +9,6 @@ from pathlib import Path
 
 # Mapping of organized files to repository directories
 DIRECTORY_MAPPING = {
-    'ai-research_tools.md': 'ai-research/tools.md',
     'car-hacking_tools.md': 'car-hacking/tools.md',
     'cloud-resources_tools.md': 'cloud-resources/tools.md',
     'cracking-passwords_tools.md': 'cracking-passwords/tools.md',

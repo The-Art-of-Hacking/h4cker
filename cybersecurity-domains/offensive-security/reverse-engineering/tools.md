@@ -37,3 +37,6 @@ This is a curated list of tools for this category.
 - [X64Dbg - An Open-Source X64/X32 Debugger For Windows](http://feedproxy.google.com/~r/PentestTools/~3/pqD8YWT3164/x64dbg-open-source-x64x32-debugger-for.html)
 - [dnSpy - .NET Debugger And Assembly Editor](http://feedproxy.google.com/~r/PentestTools/~3/JZaPW594CQE/dnspy-net-debugger-and-assembly-editor.html)
 - [uEmu - Tiny Cute Emulator Plugin For IDA Based On Unicorn.](http://feedproxy.google.com/~r/PentestTools/~3/kNTpwW_nHVk/uemu-tiny-cute-emulator-plugin-for-ida.html)
+- [Gadget Inspector](https://github.com/JackOfMostTrades/gadgetinspector) - Bytecode analyzer for Java deserialization gadget chains.
+- [Recomposer](https://github.com/secretsquirrel/recomposer) - Changes Win32/64 PE metadata so a sample can be submitted to analysis sites with a new hash.
+- [Tai-e](https://github.com/pascal-lab/Tai-e) - Static analysis framework for Java and Android.

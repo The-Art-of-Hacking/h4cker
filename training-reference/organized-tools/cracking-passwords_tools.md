@@ -55,3 +55,5 @@ The following tools are organized for this category:
 - [XMLRPC Bruteforcer - An XMLRPC Brute Forcer Targeting Wordpress](http://feedproxy.google.com/~r/PentestTools/~3/y9o5Z506UHA/xmlrpc-bruteforcer-xmlrpc-brute-forcer.html)
 - [Zip Cracker - Python Script To Crack Zip Password With Dictionary Attack And Also Use Crunch As Pipeline](http://feedproxy.google.com/~r/PentestTools/~3/he_M48ychk0/zip-cracker-python-script-to-crack-zip.html)
 - [Zydra - File Password Recovery Tool And Linux Shadow File Cracker](http://feedproxy.google.com/~r/PentestTools/~3/6ATnAnKScCs/zydra-file-password-recovery-tool-and.html)
+- [IMAPLoginTester](https://github.com/rm1984/IMAPLoginTester) - Checks IMAP login pairs from a local list during authorized testing.
+- [MailRipV2](https://github.com/DrPython3/MailRipV2) - SMTP checker used in authorized mail-service assessments.

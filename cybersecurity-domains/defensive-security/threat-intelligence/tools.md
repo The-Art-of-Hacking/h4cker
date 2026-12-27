@@ -142,3 +142,4 @@ This is a curated list of tools for this category.
 - [modDetective - Tool That Chronologizes Files Based On Modification Time In Order To Investigate Recent System Activity](http://www.kitploit.com/2022/07/moddetective-tool-that-chronologizes.html)
 - [Vortex](https://github.com/bad-antics/vortex) - Threat intelligence fusion platform aggregating 50+ feeds with ML-powered correlation, predictive scoring, IOC extraction, and MITRE ATT&CK/STIX/TAXII integration. Written in Julia.
 - [cl0q](https://cl0q.com) - Open search engine for domain research — 44.1M domains indexed, free API tier, no tracking.
+- [IntelOwl](https://github.com/intelowlproject/IntelOwl) - Threat-intelligence platform that analyzes files, domains, IPs, and other observables.

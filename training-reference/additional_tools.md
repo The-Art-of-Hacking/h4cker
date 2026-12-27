@@ -3,7 +3,7 @@
 This document contains additional cybersecurity and penetration testing tools that don't fit into specific categories or span multiple categories. These tools have been collected from various sources and represent a comprehensive collection of security testing utilities.
 
 For category-specific tools, please check the `tools.md` file in each respective directory:
-- [AI Research Tools](../ai/ai-security/tools.md)
+- [AI Security Tools](../ai/ai-security/ai_security_tools.md)
 - [Car Hacking Tools](../cybersecurity-domains/hardware-embedded-security/car-hacking/tools.md)
 - [Cloud Resources Tools](../cybersecurity-domains/cloud-container-security/cloud-resources/tools.md)
 - [Password Cracking Tools](../cybersecurity-domains/offensive-security/cracking-passwords/tools.md)

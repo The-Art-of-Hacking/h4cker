@@ -214,3 +214,16 @@ This is a curated list of tools for this category.
 - [pwnedOrNot v1.2.6 - OSINT Tool to Find Passwords for Compromised Email Addresses](http://feedproxy.google.com/~r/PentestTools/~3/SxvMbSv8GrY/pwnedornot-v126-osint-tool-to-find.html)
 - [shuffleDNS -  Wrapper Around Massdns Written In Go That Allows You To Enumerate Valid Subdomains](http://feedproxy.google.com/~r/PentestTools/~3/rrx6tcXT4Vg/shuffledns-wrapper-around-massdns.html)
 - [NullSec Tools - Security Toolkit With Python, Go, Rust, And C Tools For OSINT And Reconnaissance](https://github.com/bad-antics/nullsec-tools)
+- [Can I Take Over XYZ](https://github.com/EdOverflow/can-i-take-over-xyz) - Catalog of services and fingerprints for dangling DNS and subdomain takeover checks.
+- [DC-Sonar](https://github.com/ST1LLY/dc-sonar) - Reviews Active Directory domains for user-account security risks.
+- [EDD](https://github.com/RedSiege/EDD) - Enumerate Domain Data, a .NET Active Directory enumeration tool.
+- [ExchangeFinder](https://github.com/mhaskar/ExchangeFinder) - Finds Microsoft Exchange instances for a domain and identifies the version.
+- [Fierce](https://github.com/mschwager/fierce) - DNS reconnaissance for locating non-contiguous IP space and hostnames.
+- [Galer](https://github.com/dwisiswant0/galer) - Crawls pages and collects URLs from HTML attributes.
+- [Jackdaw](https://github.com/skelsec/jackdaw) - Collects Windows domain information and graphs object relationships.
+- [Nullscan](https://github.com/noptrix/nullscan) - Modular framework for chaining and automating security tests.
+- [OFFPORT_KILLER](https://github.com/TH3xACE/OFFPORT_KILLER) - Helps identify services behind ports found by manual scanning.
+- [RecScanSec](http://www.kitploit.com/search?q=RecScanSec) - Reconnaissance scanner for headers, banners, crawling, ports, and subdomains. No current official repository was found.
+- [RepoPeek](http://www.kitploit.com/2023/05/repopeek-python-script-to-get-details.html) - Gets GitHub repository details without cloning. The original repository is no longer available.
+- [Rock-ON](https://github.com/SilverPoision/Rock-ON) - All-in-one recon workflow that starts from a single domain name.
+- [URLBrute](https://github.com/ReddyyZ/urlbrute) - Directory and subdomain scanner.
