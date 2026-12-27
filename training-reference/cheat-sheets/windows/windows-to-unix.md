@@ -95,10 +95,10 @@ WSL view: /mnt/c/Users/alice/notes.txt
 | Task | Windows `cmd` | PowerShell | Unix |
 |------|---------------|------------|------|
 | Search in a file | `find "error" app.log` | `Select-String error app.log` | `grep error app.log` |
-| Case-insensitive search | `findstr /i error *.log` | `Select-String -Pattern error` | `grep -i error *.log` |
+| Case-insensitive search | `findstr /i error *.log` | `Select-String -Pattern error -Path *.log` | `grep -i error *.log` |
 | Recursive search | `findstr /s /i error *.*` | `Get-ChildItem -Recurse \| Select-String error` | `grep -R error .` |
 | Show line numbers | `findstr /n error app.log` | `Select-String error app.log` | `grep -n error app.log` |
-| Invert a match | `findstr /v error app.log` | `Select-String error -NotMatch` | `grep -v error app.log` |
+| Invert a match | `findstr /v error app.log` | `Select-String -Pattern error -Path app.log -NotMatch` | `grep -v error app.log` |
 | Find files by name | `dir /s /b *.log` | `Get-ChildItem -Recurse -Filter *.log` | `find . -name '*.log'` |
 | Sort lines | `sort names.txt` | `Get-Content names.txt \| Sort-Object` | `sort names.txt` |
 | Count lines | `find /c /v "" file.txt` | `(Get-Content file.txt).Count` | `wc -l file.txt` |
