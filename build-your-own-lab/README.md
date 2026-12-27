@@ -23,10 +23,12 @@ Note: The folks at Offensive Security have created a free training and book that
 
 - [Kali MCP Server](https://github.com/Wh0am123/MCP-Kali-Server): a lightweight API bridge that connects MCP Clients (e.g., Claude Desktop, 5ire) to the API server, allowing execution of Linux terminal commands. It enables running tools like nmap, nxc, curl, wget, gobuster, and supports AI-assisted penetration testing, solving CTF web challenges in real time, and helping with HTB or THM machines.
 
+- [SSJ](https://github.com/thirdbyte/ssj): a Docker-based helper that adds Kali Linux pentest and forensic tools to an everyday Linux distribution.
+
 
 ## Privacy Oriented Distributions
 
-- [Tails](https://tails.boum.org/)
+- [Tails](https://tails.net/)
 - [Whonix](https://www.whonix.org/)
 - [Qubes OS](https://www.qubes-os.org/)
 - [Ubuntu Privacy Remix](http://www.privacyremix.org/)
@@ -43,6 +45,8 @@ The purpose of this VM is to have a lightweight (single VM) with a few web appli
 There are several intentionally vulnerable applications and virtual machines that you can deploy in a lab (safe) environment to practice your skills. You can also run some of them in Docker containers. 
 
 Go to the [Vulnerable Servers Section](https://github.com/The-Art-of-Hacking/art-of-hacking/tree/master/vulnerable-servers) of this GitHub repository to obtain a list of dozens of vulnerable applications and VMs that can be used to practice your skills.
+
+- [SecGen](https://github.com/cliffe/SecGen): generates randomized vulnerable virtual machines for labs and CTF events.
 
 
 # Ludus Environment in Proxmox
