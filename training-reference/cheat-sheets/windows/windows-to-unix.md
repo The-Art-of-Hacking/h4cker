@@ -128,7 +128,7 @@ In `cmd`, `%VAR%` expands when the line is parsed. In Unix shells, `$VAR` expand
 | Task | Windows `cmd` | PowerShell | Unix |
 |------|---------------|------------|------|
 | List processes | `tasklist` | `Get-Process` | `ps aux` |
-| Find a process | `tasklist \| find /i notepad` | `Get-Process notepad` | `pgrep -a notepad` or `ps aux \| grep notepad` |
+| Find a process | `tasklist \| find /i "notepad"` | `Get-Process notepad` | `pgrep -a notepad` or `ps aux \| grep notepad` |
 | Stop a process | `taskkill /pid 1234` | `Stop-Process -Id 1234` | `kill 1234` |
 | Force stop | `taskkill /f /pid 1234` | `Stop-Process -Id 1234 -Force` | `kill -9 1234` |
 | List services | `sc query` or `net start` | `Get-Service` | `systemctl list-units --type=service` |
