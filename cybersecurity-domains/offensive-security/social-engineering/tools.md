@@ -17,3 +17,4 @@ This is a curated list of tools for this category.
 - [SET v8.0.1 - The Social-Engineer Toolkit](http://feedproxy.google.com/~r/PentestTools/~3/w4tiBuIcrYw/set-v801-social-engineer-toolkit.html)
 - [WireBug - A Toolset For Voice-over-IP Penetration Testing](http://feedproxy.google.com/~r/PentestTools/~3/IaWzkaPx7ow/wirebug-toolset-for-voice-over-ip.html)
 - [vPrioritizer - Tool To Understand The Contextualized Risk (vPRisk) On Asset-Vulnerability Relationship Level Across The Organization](http://feedproxy.google.com/~r/PentestTools/~3/vOiHE89Lmqw/vprioritizer-tool-to-understand.html)
+- [Doctrack](https://github.com/wavvs/doctrack) - Inspects and modifies Office Open XML documents, including tracking pixels and remote templates.
