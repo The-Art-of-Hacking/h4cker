@@ -69,7 +69,9 @@ cheat-sheets/
 │   ├── assembly-basics.md    # Reading x86 and x86-64 disassembly
 │   └── debugging-tools.md    # GDB, LLDB, WinDbg, and x64dbg
 │
-├── ai/                        # AI and security (to be expanded)
+├── ai/                        # AI and security
+│   ├── security-applications.md # Defensive AI uses in security work
+│   └── chatgpt-playbook.md   # Authorized research prompting and verification
 │
 └── misc/                      # Miscellaneous resources (to be expanded)
 ```
@@ -151,6 +153,10 @@ Each cheat sheet now includes:
 - **PowerShell**: Script structure, pipelines, functions, and error handling
 - **Regular Expressions**: Pattern matching and text processing
 - **AWK**: Text processing and data extraction
+
+#### AI (2 files)
+- **AI for Cybersecurity**: Defensive uses, limits, and controls for AI in security work
+- **ChatGPT for Security Research**: Prompting, verification, and data-handling playbook
 
 #### Databases (2 files)
 - **SQLite Pocket Reference**: CLI commands, schema inspection, queries, and backups

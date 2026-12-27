@@ -56,6 +56,11 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [AWK](./scripting/awk.md)
 - [Regular Expressions](./scripting/regex.md)
 
+### 🤖 [AI & Security](./ai/)
+- [AI for Cybersecurity](./ai/security-applications.md)
+- [ChatGPT for Security Research](./ai/chatgpt-playbook.md)
+
+
 ### 🗄️ [Databases](./databases/)
 - [SQLite Pocket Reference](./databases/sqlite.md)
 - [SQL Injection](./databases/sql-injection.md)
