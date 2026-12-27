@@ -96,3 +96,16 @@ This is a curated list of tools for this category.
 - [paradoxiaRAT - Native Windows Remote Access Tool](http://feedproxy.google.com/~r/PentestTools/~3/bqljBWuxsdw/paradoxiarat-native-windows-remote.html)
 - [pyWhat - Identify Anything. Easily Lets You Identify Emails, IP Addresses, And More...](http://feedproxy.google.com/~r/PentestTools/~3/jOygJhiVqds/pywhat-identify-anything-easily-lets.html)
 - [ripVT - Virus Total API Maltego Transform Set For Canari](http://feedproxy.google.com/~r/PentestTools/~3/n4rLmMXJVa4/ripvt-virus-total-api-maltego-transform.html)
+- [Darkdump](https://github.com/josh0xA/darkdump) - OSINT search of deep-web sources from the terminal. Darkdump2 is the same project.
+- [DomainAlerting](https://github.com/pixelbubble/DomainAlerting) - Daily alert when a newly registered domain contains chosen keywords.
+- [DorkScout](https://github.com/R4yGM/dorkscout) - Automates Google dork searches against a target or a broader result set.
+- [GHunt](https://github.com/mxrch/GHunt) - Google account OSINT framework.
+- [MetaFinder](https://github.com/Josue87/MetaFinder) - Finds documents for a domain through search engines and extracts metadata. Repository is archived.
+- [OSIPs](https://github.com/ciprianster/OSIPs) - Collects IP addresses from local files and checks Whois, Tor relays, and location.
+- [Recon-ng](https://github.com/lanmaster53/recon-ng) - Modular open-source intelligence gathering framework.
+- [reverseip_py](https://github.com/yuyudhn/reverseip_py) - Parses IPAddress.com reverse-IP results. Repository is archived.
+- [Richkit](https://github.com/aau-network-security/richkit) - Domain enrichment toolkit for analysis, local lookups, and retrieval.
+- [TLDHunt](https://github.com/yuyudhn/TLDHunt) - Checks domain availability across TLDs.
+- [uriDeep](https://github.com/mindcrypt/uriDeep) - Generates lookalike domains from Unicode confusables, with machine-learning support.
+- [Waybackurls](https://github.com/tomnomnom/waybackurls) - Fetches URLs that the Wayback Machine knows about for a domain.
+- [SpoofThatMail](https://github.com/v4d1/SpoofThatMail) - Checks whether a domain can be spoofed based on DMARC records.
