@@ -39,10 +39,15 @@ cheat-sheets/
 ├── linux/                     # Linux system administration
 │   ├── survival-guide.md     # Essential Linux commands
 │   ├── linux_metacharacters.md # Shell metacharacters
-│   └── user_management.md    # User and group management
+│   ├── user_management.md    # User and group management
+│   ├── permissions.md        # File modes, ownership, and ACLs
+│   ├── processes.md          # Process listing, signals, and services
+│   └── networking.md         # Interfaces, routes, sockets, and DNS
 │
 ├── windows/                   # Windows administration
-│   └── powershell.md         # PowerShell for security
+│   ├── command-line.md       # Windows Command Prompt
+│   ├── powershell.md         # PowerShell for security
+│   └── windows-to-unix.md    # Windows and Unix command mapping
 │
 ├── firewall/                  # Firewall and access control
 │   ├── ufw.md                # UFW firewall management
@@ -57,7 +62,10 @@ cheat-sheets/
 │
 ├── databases/                 # Database security (to be expanded)
 │
-├── reverse-engineering/       # RE tools and techniques (to be expanded)
+├── reverse-engineering/       # RE tools and techniques
+│   ├── reverse-malware-tips.md # Defensive malware analysis workflow
+│   ├── assembly-basics.md    # Reading x86 and x86-64 disassembly
+│   └── debugging-tools.md    # GDB, LLDB, WinDbg, and x64dbg
 │
 ├── ai/                        # AI and security (to be expanded)
 │
@@ -113,19 +121,29 @@ Each cheat sheet now includes:
 - **Google Dorks**: Scoped search operators for authorized site review
 - **Web Testing Techniques**: OWASP-aligned methodology for authorized assessments
 
-#### Linux (3 files)
+#### Linux (6 files)
 - **Survival Guide**: Essential Linux commands for security professionals
 - **Linux Metacharacters**: Shell special characters
 - **User Management**: User and group administration
+- **File Permissions**: Mode bits, ownership, umask, special bits, and ACLs
+- **Process Management**: Listing, signals, job control, and systemd services
+- **Network Configuration**: Interfaces, routes, sockets, DNS, and troubleshooting
 
-#### Windows (1 file)
+#### Windows (3 files)
+- **Windows Command Line**: Command Prompt navigation, files, processes, and networking
 - **PowerShell**: Comprehensive PowerShell guide for security and administration
+- **Windows to Unix**: Command mapping between Windows, PowerShell, and Unix shells
 
 #### Firewall (2 files)
 - **UFW**: Uncomplicated Firewall management
 - **Access Control**: DAC, MAC, RBAC, and ABAC models
 
-#### Scripting (5 files)
+#### Reverse Engineering (3 files)
+- **Reverse Engineering Malware Tips**: Isolated-lab triage, static and dynamic analysis, and reporting
+- **Assembly Basics**: Registers, instructions, stack, and calling conventions
+- **Debugging Tools**: GDB, LLDB, WinDbg, and x64dbg command references
+
+#### Scripting (4 files)
 - **Python for Security**: Networking, exploitation, and automation scripts
 - **Bash Scripting**: Shell scripting for automation
 - **PowerShell**: Script structure, pipelines, functions, and error handling
