@@ -107,3 +107,5 @@ The following tools are organized for this category:
 - [nDPI - Open Source Deep Packet Inspection Software Toolkit](http://feedproxy.google.com/~r/PentestTools/~3/Ehj6aq0lpFg/ndpi-open-source-deep-packet-inspection.html)
 - [packetStrider - A Network Packet Forensics Tool For SSH](http://feedproxy.google.com/~r/PentestTools/~3/i4onsW8WMW8/packetstrider-network-packet-forensics.html)
 - [packetsifterTool - A Tool To Aid Analysts In Sifting Through A Packet Capture (Pcap) To Find Noteworthy Traffic](http://feedproxy.google.com/~r/PentestTools/~3/9Vc2FhZhqLM/packetsiftertool-tool-to-aid-analysts.html)
+- [Got-Responded](https://github.com/joda32/got-responded) - Detects NBT-NS and LLMNR spoofing.
+- [Teatime](https://github.com/dmuhs/teatime) - RPC testing framework for blockchain nodes. Repository is archived.
