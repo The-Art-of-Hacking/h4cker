@@ -7,7 +7,6 @@ Resources in this track:
 - [ai-security-overview.md](ai-security-overview.md)
 - [ai_risk_management](ai_risk_management/)
 - [ai_security_tools.md](ai_security_tools.md)
-- [ai_security_tools_root.md](ai_security_tools_root.md)
 - [Coalition-for-Secure-AI-CoSAI-Risk-Map.md](Coalition-for-Secure-AI-CoSAI-Risk-Map.md)
 - [MCP-Security](MCP-Security/)
 - [model_and_genai_application_security_testing.md](model_and_genai_application_security_testing.md)
