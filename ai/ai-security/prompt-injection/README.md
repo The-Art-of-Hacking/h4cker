@@ -12,7 +12,7 @@ In advanced attacks, the LLM could be manipulated to mimic a harmful persona or 
 
 There are many different techniques for prompt injection. The table below lists some of the most popular. There is also a framework that is called [promptInject](https://github.com/agencyenterprise/promptinject) which explains and has several of these techniques.
 
-**Note**: Refer to the [AI Security Tools](../ai_security_tools.md) list for examples of tools that can be used for authorized prompt-injection testing and related defenses.
+**Note**: Refer to the [AI Security Tools Section](../ai_security_tools.md) of this GitHub repository for examples of tools that can be used for prompt injection and more adversarial attacks.
 
 | **Technique**                  | **Example**                                                                 |
 |-------------------------------|-----------------------------------------------------------------------------|
