@@ -1,20 +1,3 @@
----
-description: Authorization and access control (RBAC/ABAC/ReBAC, IDOR, mass assignment, transaction auth)
-languages:
-- c
-- go
-- java
-- javascript
-- php
-- python
-- ruby
-- typescript
-- yaml
-alwaysApply: false
----
-
-rule_id: codeguard-0-authorization-access-control
-
 ## Authorization & Access Control
 
 Enforce least privilege and precise access decisions for every request and resource, prevent IDOR and mass assignment, and provide strong transaction authorization where necessary.
@@ -33,6 +16,7 @@ Enforce least privilege and precise access decisions for every request and resou
 
 ### Preventing IDOR
 - Never trust user-supplied identifiers alone. Always verify access to each object instance.
+- Take the user's identity from the authenticated session or token, never from request parameters or bodies; if a request names a tenant, verify the user belongs to that tenant.
 - Resolve resources through user-scoped queries or server-side lookups. Example: `currentUser.projects.find(id)` instead of `Project.find(id)`.
 - Use non-enumerable identifiers (UUIDs/random) as defense-in-depth. Do not rely on obscurity alone.
 
