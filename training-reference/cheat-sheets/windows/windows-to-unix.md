@@ -231,7 +231,7 @@ WSL and Git Bash provide Unix tools on Windows. Paths and permissions still cros
 |------|---------|
 | Open WSL | `wsl` |
 | Run one Linux command | `wsl uname -a` |
-| Convert a Windows path | `wsl wslpath -a 'C:\Users\alice'` |
+| Convert a Windows path | `wsl --exec wslpath -a "C:\Users\alice"` |
 | Convert a WSL path | `wsl wslpath -w /home/alice` |
 | See Windows files from WSL | `ls /mnt/c/Users` |
 | See WSL files from Windows | `\\wsl$\Ubuntu\home\alice` |
