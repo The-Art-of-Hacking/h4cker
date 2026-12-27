@@ -60,7 +60,9 @@ cheat-sheets/
 │   ├── regex.md              # Regular expressions
 │   └── awk.md                # AWK text processing
 │
-├── databases/                 # Database security (to be expanded)
+├── databases/                 # Database security
+│   ├── sqlite.md             # SQLite CLI, schema, and queries
+│   └── sql-injection.md      # SQL injection impact, review, and prevention
 │
 ├── reverse-engineering/       # RE tools and techniques
 │   ├── reverse-malware-tips.md # Defensive malware analysis workflow
@@ -149,6 +151,10 @@ Each cheat sheet now includes:
 - **PowerShell**: Script structure, pipelines, functions, and error handling
 - **Regular Expressions**: Pattern matching and text processing
 - **AWK**: Text processing and data extraction
+
+#### Databases (2 files)
+- **SQLite Pocket Reference**: CLI commands, schema inspection, queries, and backups
+- **SQL Injection**: Impact, authorized review, and prevention
 
 ## 📈 Statistics
 
