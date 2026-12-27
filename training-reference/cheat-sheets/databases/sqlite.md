@@ -272,7 +272,7 @@ PRAGMA table_list;
 | `user_version` | Store an application schema version |
 | `table_list` | List tables and related metadata |
 
-WAL mode (`PRAGMA journal_mode = WAL;`) can improve concurrency for readers and a writer. Copy the main database together with its `-wal` and `-shm` files if you are collecting a live WAL-mode database.
+WAL mode (`PRAGMA journal_mode = WAL;`) can improve concurrency for readers and a writer. Use `.backup` for a consistent live database backup. For raw forensic collection, quiesce all database activity throughout the copy or take an atomic filesystem snapshot, preserving the main database and any present `-wal` and `-shm` files.
 
 ## Common mistakes
 
@@ -283,7 +283,7 @@ WAL mode (`PRAGMA journal_mode = WAL;`) can improve concurrency for readers and 
 | Using `= NULL` | Use `IS NULL` |
 | Assuming foreign keys are enforced | Run `PRAGMA foreign_keys = ON` |
 | Concatenating untrusted values into SQL | Bind parameters |
-| Copying only `app.db` while WAL files exist | Copy `app.db`, `app.db-wal`, and `app.db-shm`, or use `.backup` |
+| Copying live database files without a consistent snapshot | Use `.backup`, or capture the database and any present sidecar files in an atomic filesystem snapshot or while all database activity is paused throughout the copy |
 | Treating declared types as strict | Check actual stored values, or use a `STRICT` table |
 
 ## Resources
