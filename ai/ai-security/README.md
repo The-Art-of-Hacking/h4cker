@@ -14,4 +14,3 @@ Resources in this track:
 - [openclaw](openclaw/)
 - [model_security_testing.md](model_security_testing.md)
 - [prompt-injection](prompt-injection/)
-- [tools.md](tools.md)
