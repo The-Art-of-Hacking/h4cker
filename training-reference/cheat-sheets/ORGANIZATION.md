@@ -61,7 +61,10 @@ cheat-sheets/
 │
 ├── databases/                 # Database security (to be expanded)
 │
-├── reverse-engineering/       # RE tools and techniques (to be expanded)
+├── reverse-engineering/       # RE tools and techniques
+│   ├── reverse-malware-tips.md # Defensive malware analysis workflow
+│   ├── assembly-basics.md    # Reading x86 and x86-64 disassembly
+│   └── debugging-tools.md    # GDB, LLDB, WinDbg, and x64dbg
 │
 ├── ai/                        # AI and security (to be expanded)
 │
@@ -133,6 +136,11 @@ Each cheat sheet now includes:
 #### Firewall (2 files)
 - **UFW**: Uncomplicated Firewall management
 - **Access Control**: DAC, MAC, RBAC, and ABAC models
+
+#### Reverse Engineering (3 files)
+- **Reverse Engineering Malware Tips**: Isolated-lab triage, static and dynamic analysis, and reporting
+- **Assembly Basics**: Registers, instructions, stack, and calling conventions
+- **Debugging Tools**: GDB, LLDB, WinDbg, and x64dbg command references
 
 #### Scripting (4 files)
 - **Python for Security**: Networking, exploitation, and automation scripts
