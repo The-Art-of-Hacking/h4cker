@@ -214,7 +214,7 @@ PowerShell ships aliases that look like Unix or `cmd` commands. The alias runs a
 | `rm`, `del` | `Remove-Item` | `rm` / `del` | Use `-Recurse` instead of `rm -rf` |
 | `echo` | `Write-Output` | `echo` | Works for simple output |
 | `ps` | `Get-Process` | `ps` | `ps aux` is not valid PowerShell |
-| `kill` | `Stop-Process` | `kill` | Pass a process name or `-Id` |
+| `kill` | `Stop-Process` | `kill` | Use `-Name notepad` for a process name or `-Id 1234` for a PID |
 | `man` | `Get-Help` | `man` | Help topics, not Unix man pages |
 | `curl`, `wget` | `Invoke-WebRequest` | `curl` / `wget` | Call `curl.exe` for real curl |
 
