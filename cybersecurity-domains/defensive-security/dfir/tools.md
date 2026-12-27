@@ -104,3 +104,5 @@ This is a curated list of tools for this category.
 - [auditpolCIS - CIS Benchmark Testing Of Windows SIEM Configuration](http://www.kitploit.com/2023/04/auditpolcis-cis-benchmark-testing-of.html)
 - [efiXplorer - IDA Plugin For UEFI Firmware Analysis And Reverse Engineering Automation](http://feedproxy.google.com/~r/PentestTools/~3/EOgwR1mGuz8/efixplorer-ida-plugin-for-uefi-firmware.html)
 - [reFlutter - Flutter Reverse Engineering Framework](http://www.kitploit.com/2022/01/reflutter-flutter-reverse-engineering.html)
+- [Hunt-Sleeping-Beacons](https://github.com/thefLink/Hunt-Sleeping-Beacons) - Looks for sleeping beacon activity on a host.
+- [Sampler](https://github.com/sqshq/sampler) - Runs shell commands on a schedule and visualizes or alerts on the output.

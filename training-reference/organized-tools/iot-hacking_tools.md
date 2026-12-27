@@ -32,3 +32,4 @@ The following tools are organized for this category:
 - [Umay - IoT Malware Similarity Analysis Platform](http://www.kitploit.com/2021/12/umay-iot-malware-similarity-analysis.html)
 - [Urlgrab - A Golang Utility To Spider Through A Website Searching For Additional Links](http://feedproxy.google.com/~r/PentestTools/~3/o26F28QBGHY/urlgrab-golang-utility-to-spider.html)
 - [VSHG - Hardware resistance & enhanced security for GnuPG](http://feedproxy.google.com/~r/PentestTools/~3/6L_0uMuwloY/vshg-hardware-resistance-enhanced.html)
+- [Amlsec](https://github.com/sbaresearch/amlsec) - Identifies security risks from AutomationML engineering data used in industrial systems.

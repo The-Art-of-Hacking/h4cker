@@ -256,3 +256,10 @@ The following tools are organized for this category:
 - [pFuzz - Helps Us To Bypass Web Application Firewall By Using Different Methods At The Same Time](http://feedproxy.google.com/~r/PentestTools/~3/oFcTLQsG-wk/pfuzz-helps-us-to-bypass-web.html)
 - [reNgine - An Automated Reconnaissance Framework Meant For Gathering Information During Penetration Testing Of Web Applications](http://feedproxy.google.com/~r/PentestTools/~3/DqEKuwTfcIY/rengine-automated-reconnaissance.html)
 - [uDork - Tool That Uses Advanced Google Search Techniques To Obtain Sensitive Information In Files Or Directories, Find IoT Devices, Detect Versions Of Web Applications, And So On](http://feedproxy.google.com/~r/PentestTools/~3/evrS1p3uO9k/udork-tool-that-uses-advanced-google.html)
+- [ATOR](https://github.com/PortSwigger/ator) - Burp Suite extension that obtains and replaces authentication tokens during scans.
+- [droopescan](https://github.com/droope/droopescan) - Plugin-based scanner for Drupal, SilverStripe, and other CMS platforms.
+- [Juumla](https://github.com/dsssssssm/juumla) - Identifies Joomla versions, configuration files, and related issues.
+- [JWT Key ID Injector](https://github.com/dariusztytko/jwt-key-id-injector) - Checks a hypothetical JWT key-id handling weakness.
+- [OWASP Raider](https://github.com/OWASP/raider) - Framework for testing web authentication and other stateful HTTP processes.
+- [Tarnish](https://github.com/mandatoryprogrammer/tarnish) - Static analysis tool for Chrome extension security reviews.
+- [vulnx](https://github.com/anouarbensaad/vulnx) - CMS detection and vulnerability scanning helper.
