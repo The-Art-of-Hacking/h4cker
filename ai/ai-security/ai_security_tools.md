@@ -57,7 +57,7 @@ _Products that intercept prompts and responses and apply security or privacy rul
 ## GenAI Security Standards and Solution Landscapes
 
 - [OWASP GenAI Security Project](https://genai.owasp.org/) - umbrella project for **LLM Top 10**, AI security landscape, governance checklist, threat intelligence, agentic app security, secure AI adoption, data security, and AI red teaming initiatives.
-  - **LLM Top 10 (2025)** – updated top risks for LLM/GenAI applications.
+  - **LLM Top 10 (2026)** – updated top risks for LLM/GenAI applications.
   - **AI Security Solution Landscape** – vendor-agnostic overview of tools mapped to key GenAI risks.
   - **Threat Defense COMPASS 1.0** – consolidated view of threats, vulnerabilities, defenses, and mitigations for GenAI systems.
   - **Solutions Reference Guide (Q2–Q3 2025)** – catalog of commercial and open source controls aligned to OWASP GenAI projects.

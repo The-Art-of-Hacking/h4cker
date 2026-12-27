@@ -4,13 +4,13 @@ This file is an entry point for **testing the security of AI/ML models and GenAI
 
 - `ai_security_tools.md` – curated list of offensive and defensive AI security tools.
 - `ai_risk_management/README.md` – governance, regulatory, and risk management frameworks.
-- `prompt_injection/README.md` – prompt injection, jailbreak techniques, and defenses.
+- [prompt-injection/README.md](prompt-injection/README.md) – prompt injection taxonomy, impact, and defenses.
 - `training_environment_security/README.md` – securing training and fine‑tuning environments.
 
 ### 1. Core Guidance and Taxonomies
 
 - [OWASP GenAI Security Project](https://genai.owasp.org/)
-  - **LLM Top 10 (2025)** – primary risk taxonomy for LLM and GenAI applications.
+  - **LLM Top 10 (2026)** – primary risk taxonomy for LLM and GenAI applications.
   - **AI Security Landscape** and **Solutions Reference Guide (Q2–Q3 2025)** – map risks to available controls.
   - **Threat Defense COMPASS 1.0** – consolidated view of threats, vulnerabilities, defenses, and mitigations that can be used as a checklist for model/application testing.
 - [OWASP AI Security and Privacy Guide](https://owasp.org/www-project-ai-security-and-privacy-guide/)
