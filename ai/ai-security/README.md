@@ -3,6 +3,7 @@
 Resources in this track:
 
 - [ai-algorithmic-red-teaming](ai-algorithmic-red-teaming/)
+- [agent-skills](agent-skills/)
 - [ai-risk-management](ai-risk-management/)
 - [ai-security-overview.md](ai-security-overview.md)
 - [ai_risk_management](ai_risk_management/)
