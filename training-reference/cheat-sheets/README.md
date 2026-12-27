@@ -52,6 +52,7 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 ### 📝 [Scripting & Programming](./scripting/)
 - [Python for Security](./scripting/python-security.md)
 - [Bash Scripting](./scripting/bash.md)
+- [PowerShell](./scripting/powershell.md)
 - [AWK](./scripting/awk.md)
 - [Regular Expressions](./scripting/regex.md)
 

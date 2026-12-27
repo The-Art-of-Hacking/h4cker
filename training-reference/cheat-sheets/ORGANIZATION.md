@@ -56,6 +56,7 @@ cheat-sheets/
 ├── scripting/                 # Programming and scripting
 │   ├── python-security.md    # Python for cybersecurity
 │   ├── bash.md               # Bash scripting
+│   ├── powershell.md         # PowerShell scripting
 │   ├── regex.md              # Regular expressions
 │   └── awk.md                # AWK text processing
 │
@@ -145,6 +146,7 @@ Each cheat sheet now includes:
 #### Scripting (4 files)
 - **Python for Security**: Networking, exploitation, and automation scripts
 - **Bash Scripting**: Shell scripting for automation
+- **PowerShell**: Script structure, pipelines, functions, and error handling
 - **Regular Expressions**: Pattern matching and text processing
 - **AWK**: Text processing and data extraction
 
