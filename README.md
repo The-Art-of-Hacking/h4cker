@@ -14,7 +14,6 @@ Curated and maintained by [Omar Santos](https://omarsantos.io/)
 
 [![Website](https://img.shields.io/badge/Website-hackerrepo.org-164B63?style=for-the-badge)](https://hackerrepo.org)
 [![Training](https://img.shields.io/badge/Training-hackertraining.org-0A66C2?style=for-the-badge)](https://hackertraining.org)
-[![Labs](https://img.shields.io/badge/Labs-lab.h4cker.org-2E8B57?style=for-the-badge)](https://lab.h4cker.org)
 [![Certs](https://img.shields.io/badge/Cert%20Roadmap-certs.hacker26.com-6F42C1?style=for-the-badge)](https://certs.hacker26.com)
 
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0D1117?style=flat-square)
