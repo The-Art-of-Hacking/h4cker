@@ -117,7 +117,7 @@ WSL view: /mnt/c/Users/alice/notes.txt
 | Persist a variable | `setx NAME value` | `[Environment]::SetEnvironmentVariable(...)` | Edit `~/.bashrc` or equivalent |
 | Redirect output | `dir > out.txt` | `Get-ChildItem > out.txt` | `ls > out.txt` |
 | Append output | `dir >> out.txt` | `Get-ChildItem >> out.txt` | `ls >> out.txt` |
-| Pipe | `dir \| find "txt"` | `Get-ChildItem \| Select-String txt` | `ls \| grep txt` |
+| Pipe | `dir \| find "txt"` | `Get-ChildItem -Name \| Select-String txt` | `ls \| grep txt` |
 | Previous exit code | `%ERRORLEVEL%` | `$LASTEXITCODE` | `$?` |
 | Run and exit | `cmd /c hostname` | `powershell -Command hostname` | `bash -c hostname` |
 
