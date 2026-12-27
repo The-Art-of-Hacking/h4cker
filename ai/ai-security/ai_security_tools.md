@@ -21,6 +21,7 @@ This is a work in progress, curated list of AI Security tools:
 -  [PurpleLlama](https://github.com/facebookresearch/PurpleLlama)
 -  [jailbreak-evaluation](https://github.com/controllability/jailbreak-evaluation)
 - [Argus](https://github.com/gy15901580825/Argus)
+- [AI-Entropy-Mapper](https://github.com/bad-antics/ai-entropy-mapper) - Entropy and statistical analysis helper for identifying AI-generated or AI-hosted targets.
 
 ## Prompt Firewall and Redaction
 
