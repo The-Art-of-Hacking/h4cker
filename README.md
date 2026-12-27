@@ -2,7 +2,7 @@
 
 # h4cker
 
-**Cybersecurity and AI security resources for study, labs, and authorized testing**
+**Thousands of Cybersecurity and AI Security resources for study, labs, and authorized testing**
 
 Curated and maintained by [Omar Santos](https://omarsantos.io/)
 
