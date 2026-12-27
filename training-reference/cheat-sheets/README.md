@@ -11,6 +11,7 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [Tshark - Terminal Wireshark](./networking/tshark.md)
 - [Wireshark - Display Filters](./networking/wireshark-filters.md)
 - [Scapy - Packet Manipulation](./networking/scapy.md)
+- [IP Command](./networking/ip-command.md)
 - [Insecure Protocols](./networking/insecure-protocols.md)
 
 ### 🔍 [Digital Forensics](./forensics/)

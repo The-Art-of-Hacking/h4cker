@@ -20,6 +20,7 @@ cheat-sheets/
 │   ├── tshark.md             # Terminal Wireshark
 │   ├── wireshark-filters.md  # Wireshark display filters
 │   ├── scapy.md              # Python packet manipulation
+│   ├── ip-command.md         # Linux iproute2 ip command
 │   └── insecure-protocols.md # List of insecure protocols
 │
 ├── forensics/                 # Digital forensics
@@ -85,13 +86,14 @@ Each cheat sheet now includes:
 
 ### 4. New Cheat Sheets Created
 
-#### Networking (7 files)
+#### Networking (8 files)
 - **Nmap**: Complete guide with scan types, NSE scripts, evasion techniques
 - **Netcat**: Swiss Army knife usage including shells, file transfers, and pivoting
 - **Tcpdump**: Packet capture with comprehensive filters and analysis examples
 - **Tshark**: Terminal-based Wireshark usage
 - **Wireshark Filters**: Display filters for protocol analysis
 - **Scapy**: Python-based packet manipulation
+- **IP Command**: Linux iproute2 commands for interfaces, addresses, routes, and namespaces
 - **Insecure Protocols**: List of protocols to avoid
 
 #### Forensics (1 file)
