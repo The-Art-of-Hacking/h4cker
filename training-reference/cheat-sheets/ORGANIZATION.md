@@ -23,7 +23,8 @@ cheat-sheets/
 │   └── insecure-protocols.md # List of insecure protocols
 │
 ├── forensics/                 # Digital forensics
-│   └── volatility.md         # Memory forensics with Volatility
+│   ├── volatility.md         # Memory forensics with Volatility
+│   └── memory-forensics.md   # Memory acquisition and analysis workflow
 │
 ├── exploitation/              # Exploitation tools
 │   ├── metasploit.md         # Metasploit Framework guide
@@ -96,8 +97,9 @@ Each cheat sheet now includes:
 - **Scapy**: Python-based packet manipulation
 - **Insecure Protocols**: List of protocols to avoid
 
-#### Forensics (1 file)
+#### Forensics (2 files)
 - **Volatility**: Memory forensics framework for incident response and malware analysis
+- **Memory Forensics Overview**: Acquisition, integrity, and analysis workflow for RAM and related sources
 
 #### Exploitation (2 files)
 - **Metasploit**: Complete Metasploit Framework guide
