@@ -229,7 +229,7 @@ sqlite3 restored.db < app.sql
 
 `.dump` writes SQL that can recreate schema and data. `.backup` copies a consistent database file. Prefer `.backup` for a live database that may still be in use.
 
-CSV import expects the destination table to exist unless you use the shell options that create one. Check `.import` help before loading untrusted files.
+If the destination table does not exist, `.import --csv` creates it using the first row as column names. If the table already exists, every row is imported as data; use `--skip 1` for a CSV with a header. Check `.import` help before loading untrusted files.
 
 ## Parameters and safe queries
 
