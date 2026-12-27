@@ -103,9 +103,7 @@ Start the security track with the [AI Security Overview](ai/ai-security/ai-secur
 | Site | Use it for |
 | --- | --- |
 | [hackerrepo.org](https://hackerrepo.org) | Project homepage for this repository |
-| [site.h4cker.org](https://site.h4cker.org/) | Courses, books, labs, and related learning resources |
 | [hackertraining.org](https://hackertraining.org) | Training programs and live classes |
-| [lab.h4cker.org](https://lab.h4cker.org/) | Building a cybersecurity lab and cyber range |
 | [certs.hacker26.com](https://certs.hacker26.com) | Interactive certification roadmap |
 | [websploit.org](https://websploit.org/) | WebSploit Labs practice environment |
 | [hackingscenarios.com](https://hackingscenarios.com) | Cloud-based hacking scenarios |
