@@ -82,6 +82,7 @@
 - 🎫 Self-Signed Certificates: Testing environment certificates
 - ⛓️ Certificate Chains: Trust hierarchy and validation
 - ✅ Certificate Verification: Validation procedures
+- 🔎 Certificate inspection: [PDFFields SSL Certificate Decoder](https://www.pdffields.com/ssl-certificate-decoder) for browser-local X.509/PEM decoding
 
 **PKI Infrastructure:**
 - Certificate Authority setup (Root, Intermediate, Issuing)
@@ -105,7 +106,7 @@
 - 🎯 Modern cipher suite selection
 - ⚡ Performance optimization (HTTP/2, HTTP/3, OCSP stapling)
 - 🔒 Security headers (HSTS, CSP, X-Frame-Options)
-- 🧪 Testing tools (SSL Labs, testssl.sh, OpenSSL s_client)
+- 🧪 Testing tools (SSL Labs, testssl.sh, OpenSSL s_client, [PDFFields SSL Certificate Decoder](https://www.pdffields.com/ssl-certificate-decoder))
 
 **Configurations For:**
 - Web servers (Apache, Nginx)
@@ -481,6 +482,7 @@ Week 4-5: CI/CD Integration
 - [Open Quantum Safe Project](https://openquantumsafe.org/)
 - [Mozilla SSL Configuration Generator](https://ssl-config.mozilla.org/)
 - [SSL Labs](https://www.ssllabs.com/)
+- [PDFFields SSL Certificate Decoder](https://www.pdffields.com/ssl-certificate-decoder) - Browser-local X.509 and PEM certificate parser
 
 ### Books & Documentation
 - [Applied Cryptography - Bruce Schneier](https://www.schneier.com/books/applied-cryptography/)

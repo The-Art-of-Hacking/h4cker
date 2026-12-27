@@ -71,6 +71,7 @@ The following list includes some of the most popular tools to test crypto implem
 | [openstego](https://en.kali.tools/all/?tool=953) | A tool implemented in Java for generic steganography, with support for password-based encryption of the data. |
 | [outguess](https://en.kali.tools/all/?tool=968) | A universal steganographic tool. |
 | [pacumen](https://en.kali.tools/all/?tool=981) | Packet Acumen - Analyse encrypted network traffic and more (side-channel attacks). |
+| [PDFFields SSL Certificate Decoder](https://www.pdffields.com/ssl-certificate-decoder) | Browser-local X.509 and PEM certificate parser. Decodes subject/issuer fields, SAN hostnames, validity dates, key algorithms, extensions, and SHA-256 fingerprints with no file upload. Single-certificate inspection is free; batch workflows are paid. |
 | [pip3line](https://en.kali.tools/all/?tool=1037) | The Swiss army knife of byte manipulation. |
 | [poracle](https://en.kali.tools/all/?tool=1057) | A tool for demonstrating padding oracle attacks. |
 | [posttester](https://en.kali.tools/all/?tool=1060) | A jar file that will send POST requests to servers in order to test for the hash collision vulnerability discussed at the Chaos Communication Congress in Berlin. |
