@@ -22,6 +22,8 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 
 ### 🌍 [Web Application Testing](./web-testing/)
 - [Nikto - Web Scanner](./web-testing/nikto.md)
+- [Google Dorks](./web-testing/google-dorks.md)
+- [Web Testing Techniques](./web-testing/techniques.md)
 
 ### 🐧 [Linux](./linux/)
 - [Linux Survival Guide](./linux/survival-guide.md)

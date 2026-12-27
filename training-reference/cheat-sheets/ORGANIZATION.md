@@ -30,7 +30,9 @@ cheat-sheets/
 │   └── msfvenom.md           # Payload generation
 │
 ├── web-testing/               # Web application testing
-│   └── nikto.md              # Nikto web scanner
+│   ├── nikto.md              # Nikto web scanner
+│   ├── google-dorks.md       # Scoped Google search operators
+│   └── techniques.md         # Authorized web testing methodology
 │
 ├── linux/                     # Linux system administration
 │   ├── survival-guide.md     # Essential Linux commands
@@ -101,8 +103,10 @@ Each cheat sheet now includes:
 - **Metasploit**: Complete Metasploit Framework guide
 - **Msfvenom**: Payload generation for all platforms
 
-#### Web Testing (1 file)
+#### Web Testing (3 files)
 - **Nikto**: Web vulnerability scanner
+- **Google Dorks**: Scoped search operators for authorized site review
+- **Web Testing Techniques**: OWASP-aligned methodology for authorized assessments
 
 #### Linux (3 files)
 - **Survival Guide**: Essential Linux commands for security professionals
