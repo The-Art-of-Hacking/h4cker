@@ -45,6 +45,10 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [AWK](./scripting/awk.md)
 - [Regular Expressions](./scripting/regex.md)
 
+### 🗄️ [Databases](./databases/)
+- [SQLite Pocket Reference](./databases/sqlite.md)
+- [SQL Injection](./databases/sql-injection.md)
+
 ## 🚀 Quick Start
 
 Each directory contains focused cheat sheets with:
