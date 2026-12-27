@@ -36,7 +36,9 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [Network Configuration](./linux/networking.md)
 
 ### 🪟 [Windows](./windows/)
+- [Windows Command Line](./windows/command-line.md)
 - [PowerShell](./windows/powershell.md)
+- [Windows to Unix Cheatsheet](./windows/windows-to-unix.md)
 
 ### 🔥 [Firewall & Security](./firewall/)
 - [UFW - Uncomplicated Firewall](./firewall/ufw.md)

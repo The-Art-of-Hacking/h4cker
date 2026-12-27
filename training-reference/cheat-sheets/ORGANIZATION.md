@@ -45,7 +45,9 @@ cheat-sheets/
 │   └── networking.md         # Interfaces, routes, sockets, and DNS
 │
 ├── windows/                   # Windows administration
-│   └── powershell.md         # PowerShell for security
+│   ├── command-line.md       # Windows Command Prompt
+│   ├── powershell.md         # PowerShell for security
+│   └── windows-to-unix.md    # Windows and Unix command mapping
 │
 ├── firewall/                  # Firewall and access control
 │   ├── ufw.md                # UFW firewall management
@@ -123,8 +125,10 @@ Each cheat sheet now includes:
 - **Process Management**: Listing, signals, job control, and systemd services
 - **Network Configuration**: Interfaces, routes, sockets, DNS, and troubleshooting
 
-#### Windows (1 file)
+#### Windows (3 files)
+- **Windows Command Line**: Command Prompt navigation, files, processes, and networking
 - **PowerShell**: Comprehensive PowerShell guide for security and administration
+- **Windows to Unix**: Command mapping between Windows, PowerShell, and Unix shells
 
 #### Firewall (2 files)
 - **UFW**: Uncomplicated Firewall management
