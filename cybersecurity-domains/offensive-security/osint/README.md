@@ -34,12 +34,14 @@ Ethical hackers document their findings and provide insights to organizations on
 - [Opsis](https://useopsis.com/) - Finds the accounts linked to an email address, username or domain across 1000+ source modules (reverse email lookup). Freemium.
 - [PRISM](https://github.com/NovaCode37/Prism-platform) - Self-hosted OSINT platform with a web dashboard: domains, IPs, emails, phone numbers and usernames across 22+ modules, with an exposure score, entity graph and HTML/PDF reports.
 - [Recon-NG](https://github.com/lanmaster53/recon-ng)
+- [RemoveDog Metadata Inspector](https://remove.dog/tools/metadata-inspector) - Free browser-local EXIF, GPS, XMP, IPTC, and C2PA container metadata inspector for JPEG, PNG, WebP, AVIF, and HEIC with zero uploads ([MIT CLI/library](https://github.com/0xDrummer/metadata-inspector)).
 - [Scrapy](https://scrapy.org)
 - [Screaming Frog](https://www.screamingfrog.co.uk)
 - [Shodan](https://shodan.io)
 - [SubdomainRadar](https://subdomainradar.io)
 - [SpiderFoot](http://spiderfoot.net)
 - [theHarvester](https://github.com/laramies/theHarvester)
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account, and premium data is paid.
 - [Visual SEO Studio](https://visual-seo.com/)
 - [Web Data Extractor](http://www.webextractor.com)
 - [Xenu](http://home.snafu.de)
@@ -94,12 +96,14 @@ Ethical hackers document their findings and provide insights to organizations on
 ### Data Breach Query Tools
 - BaseQuery: https://github.com/g666gle/BaseQuery
 - Buster: https://github.com/sham00n/buster
+- Dark Radar: https://investigation.darkradar.com/investigate
 - h8mail: https://github.com/khast3x/h8mail
 - Hudson Rock: https://www.hudsonrock.com/threat-intelligence-cybercrime-tools
 - LeakLooker: https://github.com/woj-ciech/LeakLooker
 - LeakRadar: https://leakradar.io
 - PwnDB: https://github.com/davidtavarez/pwndb
 - Scavenger: https://github.com/rndinfosecguy/Scavenger
+- VantaPrism: https://vantaprism.io/threat-report
 - WhatBreach: https://github.com/Ekultek/WhatBreach
 
 ### IP address and DNS Lookup Tools
@@ -124,6 +128,8 @@ Ethical hackers document their findings and provide insights to organizations on
 * [twtData](https://twtdata.com/) - Export a public X (Twitter) account's followers, following or tweets to CSV (paid per export).
 * [TKMetrics](https://tkmetrics.com/) - Compare public TikTok creators on median views per post and engagement (free searches show 3 creators; filters and CSV export are paid).
 * [IGDataHub](https://igdatahub.com/) - Look up a public Instagram profile, hashtag or place: followers, engagement rate, top posts and follower history (lookups are free; CSV export is paid).
+* [SnapDataHub](https://snapdatahub.com/) - Look up a public Snapchat creator's subscribers and Spotlight performance, plus a daily Rising Creators list and trending hashtags and sounds (influencer search shows 3 creators free; more is paid).
+* [Unduhku](https://unduhku.com/) - Free browser-based TikTok downloader for archiving public videos as watermark-free MP4, muted video, MP3/M4A audio or Photo Mode slides (no login; Indonesian interface).
 
 ### Acquisitions and 
 - [OCCRP Aleph](https://aleph.occrp.org/) - The global archive of research material for investigative reporting.
