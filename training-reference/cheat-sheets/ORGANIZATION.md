@@ -39,10 +39,7 @@ cheat-sheets/
 ├── linux/                     # Linux system administration
 │   ├── survival-guide.md     # Essential Linux commands
 │   ├── linux_metacharacters.md # Shell metacharacters
-│   ├── user_management.md    # User and group management
-│   ├── permissions.md        # File modes, ownership, and ACLs
-│   ├── processes.md          # Process listing, signals, and services
-│   └── networking.md         # Interfaces, routes, sockets, and DNS
+│   └── user_management.md    # User and group management
 │
 ├── windows/                   # Windows administration
 │   └── powershell.md         # PowerShell for security
@@ -115,13 +112,10 @@ Each cheat sheet now includes:
 - **Google Dorks**: Scoped search operators for authorized site review
 - **Web Testing Techniques**: OWASP-aligned methodology for authorized assessments
 
-#### Linux (6 files)
+#### Linux (3 files)
 - **Survival Guide**: Essential Linux commands for security professionals
 - **Linux Metacharacters**: Shell special characters
 - **User Management**: User and group administration
-- **File Permissions**: Mode bits, ownership, umask, special bits, and ACLs
-- **Process Management**: Listing, signals, job control, and systemd services
-- **Network Configuration**: Interfaces, routes, sockets, DNS, and troubleshooting
 
 #### Windows (1 file)
 - **PowerShell**: Comprehensive PowerShell guide for security and administration

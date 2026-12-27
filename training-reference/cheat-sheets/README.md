@@ -31,9 +31,6 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [Linux Survival Guide](./linux/survival-guide.md)
 - [Linux Metacharacters](./linux/linux_metacharacters.md)
 - [User Management](./linux/user_management.md)
-- [File Permissions](./linux/permissions.md)
-- [Process Management](./linux/processes.md)
-- [Network Configuration](./linux/networking.md)
 
 ### 🪟 [Windows](./windows/)
 - [PowerShell](./windows/powershell.md)
