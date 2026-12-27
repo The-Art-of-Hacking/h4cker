@@ -58,7 +58,9 @@ cheat-sheets/
 │
 ├── reverse-engineering/       # RE tools and techniques (to be expanded)
 │
-├── ai/                        # AI and security (to be expanded)
+├── ai/                        # AI and security
+│   ├── security-applications.md # Defensive AI uses in security work
+│   └── chatgpt-playbook.md   # Authorized research prompting and verification
 │
 └── misc/                      # Miscellaneous resources (to be expanded)
 ```
@@ -129,6 +131,10 @@ Each cheat sheet now includes:
 - **Bash Scripting**: Shell scripting for automation
 - **Regular Expressions**: Pattern matching and text processing
 - **AWK**: Text processing and data extraction
+
+#### AI (2 files)
+- **AI for Cybersecurity**: Defensive uses, limits, and controls for AI in security work
+- **ChatGPT for Security Research**: Prompting, verification, and data-handling playbook
 
 ## 📈 Statistics
 

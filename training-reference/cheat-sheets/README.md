@@ -45,6 +45,10 @@ A comprehensive collection of cybersecurity cheat sheets covering networking, ex
 - [AWK](./scripting/awk.md)
 - [Regular Expressions](./scripting/regex.md)
 
+### 🤖 [AI & Security](./ai/)
+- [AI for Cybersecurity](./ai/security-applications.md)
+- [ChatGPT for Security Research](./ai/chatgpt-playbook.md)
+
 ## 🚀 Quick Start
 
 Each directory contains focused cheat sheets with:
