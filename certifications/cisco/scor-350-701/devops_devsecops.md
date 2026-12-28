@@ -110,6 +110,7 @@ In conclusion, the adoption of DevOps, CI/CD, and DevSecOps is transformative, e
   - [Github actions](https://github.com/features/actions) - GitHub Actions makes it easy to automate all your software workflows, now with world-class CI/CD.
   - [Kraken CI](https://kraken.ci/) - Modern CI/CD, open-source, on-premise system that is highly scalable and focused on testing.
   - [Earthly](https://earthly.dev/) - Develop CI/CD pipelines locally and run them anywhere.
+  - [Zipline](https://zipline.fast/) - runs GitHub Actions jobs on hosted Linux machines, each job in its own new virtual machine.
 
 ## Source Code Management
 
