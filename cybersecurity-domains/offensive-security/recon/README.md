@@ -4,7 +4,7 @@
 
 ### Website Exploration and "Google Hacking"
 * censys - https://censys.io
-* Spyse - https://spyse.com
+* DomainKits Subdomain Finder - https://domainkits.com/tools/subdomains
 * netcraft - https://searchdns.netcraft.com
 * Google Hacking Database (GHDB) - https://www.exploit-db.com/google-hacking-database
 * ExifTool - https://www.sno.phy.queensu.ca/~phil/exiftool
