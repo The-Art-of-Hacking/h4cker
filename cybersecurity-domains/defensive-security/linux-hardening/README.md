@@ -8,6 +8,7 @@ The following are a few resources related to hardening Linux implementations.
 ### Cool Ways to Test Your Linux Knowledge
 - [Overthewire: Bandit](https://overthewire.org/wargames/bandit/)
 - [Tryhackme: Linux Modules](https://tryhackme.com/room/linuxmodules)
+- [OnCallReady: One of ten thousand guesses worked](https://oncallready.dev/incidents/one-of-ten-thousand-guesses-worked/) (a break-in over SSH: read auth.log, find what was left behind, switch off password logins)
 
 ## Benchmarks and Hardening Guides
 - [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks/)
