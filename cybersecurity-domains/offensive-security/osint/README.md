@@ -91,7 +91,7 @@ Ethical hackers document their findings and provide insights to organizations on
 - Huge TLS/SSL certificate DB with advanced search: https://certdb.com
 - netcraft: https://searchdns.netcraft.com
 - SiteDigger: http://www.mcafee.com/us/downloads/free-tools/sitedigger.aspx
-- Spyse: https://spyse.com
+- DomainKits Subdomain Finder: https://domainkits.com/tools/subdomains
 
 ### Data Breach Query Tools
 - BaseQuery: https://github.com/g666gle/BaseQuery
