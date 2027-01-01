@@ -178,6 +178,7 @@ Unintended tool execution chains when using multiple MCP servers, causing data l
 - [One of my original posts about MCP Security](http://cs.co/mcp-security)
 - [OWASP CheatSheet – A Practical Guide for Securely Using Third-Party MCP Servers](https://genai.owasp.org/resource/cheatsheet-a-practical-guide-for-securely-using-third-party-mcp-servers-1-0/)
 - [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [Lab: your AI tool says it's read-only. Test it.](https://github.com/msaleme/red-team-blue-team-agent-fabric/tree/main/labs/read-only): a free 30-minute local lab. Four MCP tools all say they are read-only, and you test which ones are. One of them fools the test.
 
 ---
 
